@@ -1,26 +1,26 @@
 {
-  "player_id": "7416595125730213889",
+  "player_id": "7108510430800642049",
   "region": "auto",
   "country_guess": "IN",
   "profile": {
-    "username": "Epstien_team",
-    "shortId": "953LEM",
-    "picUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnxfKH0jWWYC7LKWEtNrGkmM-ko5nYMdIxi85A5SLIFbgFDw=s96-c",
+    "username": "IQ_Abu.Abbas",
+    "shortId": "FTVTUJ",
+    "picUrl": "",
     "levelImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_playerlevel.png",
-    "rank": "Master I",
-    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_5_rating_1.png"
+    "rank": "Legendary",
+    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_7_rating_1.png"
   },
   "resolved": {
     "region": "sa",
-    "country": "IN"
+    "country": "US"
   },
-  "country": "IN",
+  "country": "US",
   "freebies": [
     {
       "skuId": "com.activision.callofduty.shooter.tier_1d_0_0",
       "name": "DAILY GIFT",
       "status": "ACTIVE",
-      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "buyUrl": "https://order-us.codashop.com/claim-freebie-reward",
       "remaining": 1,
       "limit": 1,
       "refreshRate": 86400.0,
@@ -30,7 +30,7 @@
       "skuId": "com.activision.callofduty.webstore2_a_0_0",
       "name": "FREE BACKPACK + CHARM",
       "status": "ACTIVE",
-      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "buyUrl": "https://order-us.codashop.com/claim-freebie-reward",
       "remaining": 1,
       "limit": 1,
       "refreshRate": 8640000000.0,
